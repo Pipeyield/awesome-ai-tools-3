@@ -178,6 +178,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [Workato](https://somi.ai/products/workato) - One platform for intelligent integration & workflow automation across your organization. [![link]](https://www.workato.com/)
 - [looot](https://looot.ai) - Business data API and hosted MCP server for AI agents: people and company enrichment, work emails, SERP and web search. Prepaid, paid per call.
 - [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration, uncensored models and abliterated routes; free MCP discovery and prepaid inference.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway / token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
 
 
 ### No Code/Low Code
