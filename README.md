@@ -177,6 +177,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [MuleSoft](https://somi.ai/products/mule-soft) -AI-powered experiences start with integration and automation. [![link]](https://www.mulesoft.com/)
 - [Workato](https://somi.ai/products/workato) - One platform for intelligent integration & workflow automation across your organization. [![link]](https://www.workato.com/)
 - [looot](https://looot.ai) - Business data API and hosted MCP server for AI agents: people and company enrichment, work emails, SERP and web search. Prepaid, paid per call.
+- [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration, uncensored models and abliterated routes; free MCP discovery and prepaid inference.
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway / token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
 
 
@@ -299,6 +300,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 - [resume.io](https://somi.ai/products/resume-io) -Create amazing professional resumes in minutes. [![link]](https://resume.io/)
 - [Kickresume](https://somi.ai/products/kickresume) - Let AI write your resume and cover letter in seconds. [![link]](https://www.kickresume.com)
 - [ResumeAI](https://withresumeai.com/) - Free ATS checker + AI resume builder; open State of ATS 2026 (738/704, Workday 37.9%). [![link]](https://withresumeai.com/)
+- [CareerBldr](https://careerbldr.com) - AI resume builder that tailors your resume to a job post, checks ATS fit and writes cover letters. [![link]](https://careerbldr.com)
 
 
 ### Marketing Tools
@@ -426,6 +428,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 
 - [Vidney](https://vidney.ai/): Browser workspace for text-to-video, image-to-video and pet-photo video effects, using shared credits and paid plans.
+- [SpokesX](https://www.spokesx.com/): AI spokesperson video creation and marketing workspace with reusable AI actors, brand context, pre-publish review workflows, and 10 free no-login browser planning tools (https://www.spokesx.com/tools).
 
 ### Video Editors
 
@@ -526,6 +529,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 ## AI Productivity Tools
 
 ### Personal Assistant
+- [ChatSequel](https://vertexforth.com/en/prax9/chatsequel/) - Free Chrome and Edge extension for continuing ChatGPT replies after a configurable delay, with per-tab controls and context handoff.
 
 
 - [Fireflies.ai](https://somi.ai/products/fireflies-ai) - Capture, search, and share your meetings seamlessly [![link]](https://fireflies.ai/?fpr=somi-ai)
@@ -639,6 +643,7 @@ Let me know if you'd like to include categories (e.g. Text Generation, Audio Too
 
 - [Future AGI](https://somi.ai/products/future-agi) -Build Trustworthy AI 10x Faster. [![link]](https://futureagi.com/)
 - [Windsor.ai](https://somi.ai/products/windsor-ai) - Connecting all your data. [![link]](https://windsor.ai/)
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Compare campaign spend and conversions across connected ad accounts and schedule the results as a weekly report.
 
 ### AI Content Detectors
 
